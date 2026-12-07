@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/entoothiast/downloads/releases/tag/lacbench-v0.6.0",
-  "notes": "Pulse trains: MultiEmStat pulse-train technique with an editor; BathBot pulse-train recording with draggable blocks per column and a move hold between columns; BathBot opens in Multi mode",
-  "published": "2026-11-30T13:20:31Z",
+  "version": "0.7.0",
+  "url": "https://github.com/entoothiast/downloads/releases/tag/lacbench-v0.7.0",
+  "notes": "One EmStat Control window for the EmStat3, MultiEmStat4 and the new PalmSens Sensit BT (USB-C and Bluetooth); the separate EmStat Multi app is gone.\n- Sensit BT: Start on trigger waits for the button on the device before the run starts.\n- Plots take the full height; markers, timer and export stay at the bottom; larger Start, Pause and Abort.\n- Fixes: Sensit BT current ranges in the data, its USB-C port found in Add instrument, a lost Bluetooth link ends the run cleanly.\n- macOS: Apple Silicon Macs only from this version (no Intel build); allow Bluetooth for EmStat Control when asked.",
+  "published": "2026-12-07T15:28:52Z",
   "files": {
-    "LacBench-macos.zip": "https://github.com/entoothiast/downloads/releases/download/lacbench-v0.6.0/LacBench-macos.zip",
-    "LacBench-windows.zip": "https://github.com/entoothiast/downloads/releases/download/lacbench-v0.6.0/LacBench-windows.zip"
+    "LacBench-macos.zip": "https://github.com/entoothiast/downloads/releases/download/lacbench-v0.7.0/LacBench-macos.zip",
+    "LacBench-windows.zip": "https://github.com/entoothiast/downloads/releases/download/lacbench-v0.7.0/LacBench-windows.zip"
   }
 }
